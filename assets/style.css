@@ -1,0 +1,10 @@
+:root{
+  --brown:#7a4f34;
+  --light:#fff;
+  --muted:#f6f3f1;
+  --text:#2b2b2b;
+}
+body{font-family:Inter,system-ui;margin:0;background:var(--muted);color:var(--text)}
+.container{max-width:1000px;margin:0 auto;padding:24px}
+header{background:var(--light);border-bottom:1px solid #eee}
+.btn{background:var(--brown);color:var(--light);padding:8px 16px;border-radius:8px;text-decoration:none}
